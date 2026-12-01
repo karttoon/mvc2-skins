@@ -661,8 +661,7 @@
    "r": "c_04_68776038_r.jpg",
    "v": "c_04_68776038_pan.mp4",
    "tex": "c_04_68776038_tex.BIN",
-   "kind": "retexture",
-   "order": 0
+   "kind": "retexture"
   },
   {
    "sub": "033f43cb",
@@ -735,21 +734,6 @@
    "kind": "retexture"
   },
   {
-   "sub": "734962e8",
-   "stageId": "05",
-   "author": "herbderken",
-   "title": "No Diving",
-   "name": "No Diving",
-   "thumb": "c_05_734962e8_thumb.jpg",
-   "c": "c_05_734962e8_c.jpg",
-   "l": "c_05_734962e8_l.jpg",
-   "r": "c_05_734962e8_r.jpg",
-   "v": "c_05_734962e8_pan.mp4",
-   "tex": "c_05_734962e8_tex.BIN",
-   "kind": "retexture",
-   "order": 0
-  },
-  {
    "sub": "eeaebd00",
    "stageId": "05",
    "author": "B604MIX",
@@ -806,19 +790,18 @@
    "kind": "retexture"
   },
   {
-   "sub": "652c62d5",
-   "stageId": "06",
-   "author": "Alan Jesse",
-   "title": "Clocktower Stage (Clear Sky) - Minigolf Clock Tower",
-   "name": "Minigolf Clock Tower",
-   "thumb": "c_06_652c62d5_thumb.jpg",
-   "c": "c_06_652c62d5_c.jpg",
-   "l": "c_06_652c62d5_l.jpg",
-   "r": "c_06_652c62d5_r.jpg",
-   "v": "c_06_652c62d5_pan.mp4",
-   "tex": "c_06_652c62d5_tex.BIN",
-   "kind": "retexture",
-   "order": 0
+   "sub": "734962e8",
+   "stageId": "05",
+   "author": "herbderken",
+   "title": "No Diving",
+   "name": "No Diving",
+   "thumb": "c_05_734962e8_thumb.jpg",
+   "c": "c_05_734962e8_c.jpg",
+   "l": "c_05_734962e8_l.jpg",
+   "r": "c_05_734962e8_r.jpg",
+   "v": "c_05_734962e8_pan.mp4",
+   "tex": "c_05_734962e8_tex.BIN",
+   "kind": "retexture"
   },
   {
    "sub": "ddde2560",
@@ -860,6 +843,20 @@
    "r": "c_06_e5970d8a_r.jpg",
    "v": "c_06_e5970d8a_pan.mp4",
    "tex": "c_06_e5970d8a_tex.BIN",
+   "kind": "retexture"
+  },
+  {
+   "sub": "652c62d5",
+   "stageId": "06",
+   "author": "Alan Jesse",
+   "title": "Clocktower Stage (Clear Sky) - Minigolf Clock Tower",
+   "name": "Minigolf Clock Tower",
+   "thumb": "c_06_652c62d5_thumb.jpg",
+   "c": "c_06_652c62d5_c.jpg",
+   "l": "c_06_652c62d5_l.jpg",
+   "r": "c_06_652c62d5_r.jpg",
+   "v": "c_06_652c62d5_pan.mp4",
+   "tex": "c_06_652c62d5_tex.BIN",
    "kind": "retexture"
   },
   {
@@ -1326,39 +1323,8 @@
    "v": "m_CV_pan.mp4",
    "tex": "m_CV_tex.BIN",
    "pol": "m_CV_pol.BIN",
-   "kind": "original"
-  },
-  {
-   "sub": "35750149",
-   "stageId": "XX",
-   "author": "herbderken",
-   "title": "Onslaught's House",
-   "name": "Onslaught's House",
-   "thumb": "c_XX_35750149_thumb.jpg",
-   "c": "c_XX_35750149_c.jpg",
-   "l": "c_XX_35750149_l.jpg",
-   "r": "c_XX_35750149_r.jpg",
-   "v": "c_XX_35750149_pan.mp4",
-   "tex": "c_XX_35750149_tex.BIN",
    "kind": "original",
-   "pol": "c_XX_35750149_pol.BIN",
-   "order": 0
-  },
-  {
-   "sub": "9a87800c",
-   "stageId": "XX",
-   "author": "Neofantomu",
-   "title": "Original - Little Tokyo",
-   "name": "Little Tokyo",
-   "thumb": "c_XX_9a87800c_thumb.jpg",
-   "c": "c_XX_9a87800c_c.jpg",
-   "l": "c_XX_9a87800c_l.jpg",
-   "r": "c_XX_9a87800c_r.jpg",
-   "v": "c_XX_9a87800c_pan.mp4",
-   "tex": "c_XX_9a87800c_tex.BIN",
-   "kind": "original",
-   "pol": "c_XX_9a87800c_pol.BIN",
-   "order": 1
+   "compareTo": "13250a16"
   },
   {
    "sub": "6bc008ff",
@@ -1388,7 +1354,8 @@
    "v": "c_XX_695f8054_pan.mp4",
    "tex": "c_XX_695f8054_tex.BIN",
    "pol": "c_XX_695f8054_pol.BIN",
-   "kind": "original"
+   "kind": "original",
+   "compareTo": "48be3eea"
   },
   {
    "sub": "a9ace327",
@@ -1406,11 +1373,27 @@
    "kind": "original"
   },
   {
+   "sub": "87e6907f",
+   "stageId": "XX",
+   "author": "herbderken",
+   "title": "Danger Room (Eternity)",
+   "name": "Danger Room (Eternity)",
+   "thumb": "c_XX_87e6907f_thumb.jpg",
+   "c": "c_XX_87e6907f_c.jpg",
+   "l": "c_XX_87e6907f_l.jpg",
+   "r": "c_XX_87e6907f_r.jpg",
+   "v": "c_XX_87e6907f_pan.mp4",
+   "tex": "c_XX_87e6907f_tex.BIN",
+   "pol": "c_XX_87e6907f_pol.BIN",
+   "kind": "original",
+   "compareTo": "abccd576"
+  },
+  {
    "sub": "b9502953",
    "stageId": "XX",
    "author": "herbderken",
-   "title": "Danger Room",
-   "name": "Danger Room",
+   "title": "Danger Room (Graffiti)",
+   "name": "Danger Room (Graffiti)",
    "thumb": "c_XX_b9502953_thumb.jpg",
    "c": "c_XX_b9502953_c.jpg",
    "l": "c_XX_b9502953_l.jpg",
@@ -1418,7 +1401,40 @@
    "v": "c_XX_b9502953_pan.mp4",
    "tex": "c_XX_b9502953_tex.BIN",
    "pol": "c_XX_b9502953_pol.BIN",
-   "kind": "original"
+   "kind": "original",
+   "compareTo": "abccd576"
+  },
+  {
+   "sub": "d017cb20",
+   "stageId": "XX",
+   "author": "Neofantomu",
+   "title": "Frieza's Ship",
+   "name": "Frieza's Ship",
+   "thumb": "c_XX_d017cb20_thumb.jpg",
+   "c": "c_XX_d017cb20_c.jpg",
+   "l": "c_XX_d017cb20_l.jpg",
+   "r": "c_XX_d017cb20_r.jpg",
+   "v": "c_XX_d017cb20_pan.mp4",
+   "tex": "c_XX_d017cb20_tex.BIN",
+   "pol": "c_XX_d017cb20_pol.BIN",
+   "kind": "original",
+   "compareTo": "8d7d44dd"
+  },
+  {
+   "sub": "a6920569",
+   "stageId": "XX",
+   "author": "TVIndustries",
+   "title": "CotA - Frosty Beach",
+   "name": "Frosty Beach",
+   "thumb": "c_XX_a6920569_thumb.jpg",
+   "c": "c_XX_a6920569_c.jpg",
+   "l": "c_XX_a6920569_l.jpg",
+   "r": "c_XX_a6920569_r.jpg",
+   "v": "c_XX_a6920569_pan.mp4",
+   "tex": "c_XX_a6920569_tex.BIN",
+   "kind": "original",
+   "pol": "c_XX_a6920569_pol.BIN",
+   "compareTo": "54c7dc25"
   },
   {
    "sub": "f5869f3a",
@@ -1434,7 +1450,7 @@
    "tex": "c_XX_f5869f3a_tex.BIN",
    "kind": "original",
    "pol": "c_XX_f5869f3a_pol.BIN",
-   "compareTo": "a6920569"
+   "compareTo": "54c7dc25"
   },
   {
    "sub": "8db75d82",
@@ -1480,6 +1496,22 @@
    "tex": "c_XX_ee98cac3_tex.BIN",
    "kind": "original",
    "pol": "c_XX_ee98cac3_pol.BIN"
+  },
+  {
+   "sub": "9a87800c",
+   "stageId": "XX",
+   "author": "Neofantomu",
+   "title": "Original - Little Tokyo",
+   "name": "Little Tokyo",
+   "thumb": "c_XX_9a87800c_thumb.jpg",
+   "c": "c_XX_9a87800c_c.jpg",
+   "l": "c_XX_9a87800c_l.jpg",
+   "r": "c_XX_9a87800c_r.jpg",
+   "v": "c_XX_9a87800c_pan.mp4",
+   "tex": "c_XX_9a87800c_tex.BIN",
+   "kind": "original",
+   "pol": "c_XX_9a87800c_pol.BIN",
+   "compareTo": "e7ad6e18"
   },
   {
    "sub": "19b009f5",
@@ -1543,6 +1575,21 @@
    "kind": "original"
   },
   {
+   "sub": "35750149",
+   "stageId": "XX",
+   "author": "herbderken",
+   "title": "Onslaught's House",
+   "name": "Onslaught's House",
+   "thumb": "c_XX_35750149_thumb.jpg",
+   "c": "c_XX_35750149_c.jpg",
+   "l": "c_XX_35750149_l.jpg",
+   "r": "c_XX_35750149_r.jpg",
+   "v": "c_XX_35750149_pan.mp4",
+   "tex": "c_XX_35750149_tex.BIN",
+   "kind": "original",
+   "pol": "c_XX_35750149_pol.BIN"
+  },
+  {
    "sub": "18087ba2",
    "stageId": "XX",
    "author": "herbderken",
@@ -1555,7 +1602,24 @@
    "v": "c_XX_18087ba2_pan.mp4",
    "tex": "c_XX_18087ba2_tex.BIN",
    "pol": "c_XX_18087ba2_pol.BIN",
-   "kind": "original"
+   "kind": "original",
+   "compareTo": "95ba8c87"
+  },
+  {
+   "sub": "45609430",
+   "stageId": "XX",
+   "author": "herbderken",
+   "title": "Raging Inferno V2",
+   "name": "Raging Inferno V2",
+   "thumb": "c_XX_45609430_thumb.jpg",
+   "c": "c_XX_45609430_c.jpg",
+   "l": "c_XX_45609430_l.jpg",
+   "r": "c_XX_45609430_r.jpg",
+   "v": "c_XX_45609430_pan.mp4",
+   "tex": "c_XX_45609430_tex.BIN",
+   "pol": "c_XX_45609430_pol.BIN",
+   "kind": "original",
+   "compareTo": "93df9b74"
   },
   {
    "sub": "b0c094ad",
@@ -1570,7 +1634,8 @@
    "v": "c_XX_b0c094ad_pan.mp4",
    "tex": "c_XX_b0c094ad_tex.BIN",
    "pol": "c_XX_b0c094ad_pol.BIN",
-   "kind": "original"
+   "kind": "original",
+   "variantOf": "SF3S - Savanna Grasslands"
   },
   {
    "sub": "dfe6a1f9",
@@ -1585,7 +1650,8 @@
    "v": "c_XX_dfe6a1f9_pan.mp4",
    "tex": "c_XX_dfe6a1f9_tex.BIN",
    "pol": "c_XX_dfe6a1f9_pol.BIN",
-   "kind": "original"
+   "kind": "original",
+   "compareTo": "c5698229"
   },
   {
    "sub": "5cce5873",
@@ -1600,7 +1666,8 @@
    "v": "c_XX_5cce5873_pan.mp4",
    "tex": "c_XX_5cce5873_tex.BIN",
    "pol": "c_XX_5cce5873_pol.BIN",
-   "kind": "original"
+   "kind": "original",
+   "compareTo": "c5698229"
   },
   {
    "sub": "2639debc",
@@ -1645,7 +1712,8 @@
    "v": "c_XX_7b1eb455_pan.mp4",
    "tex": "c_XX_7b1eb455_tex.BIN",
    "pol": "c_XX_7b1eb455_pol.BIN",
-   "kind": "original"
+   "kind": "original",
+   "compareTo": "c5698229"
   },
   {
    "sub": "0fa376d1",
@@ -1660,6 +1728,22 @@
    "v": "c_XX_0fa376d1_pan.mp4",
    "tex": "c_XX_0fa376d1_tex.BIN",
    "pol": "c_XX_0fa376d1_pol.BIN",
+   "kind": "original",
+   "compareTo": "c5698229"
+  },
+  {
+   "sub": "f469119b",
+   "stageId": "XX",
+   "author": "herbderken",
+   "title": "Waffle House",
+   "name": "Waffle House",
+   "thumb": "c_XX_f469119b_thumb.jpg",
+   "c": "c_XX_f469119b_c.jpg",
+   "l": "c_XX_f469119b_l.jpg",
+   "r": "c_XX_f469119b_r.jpg",
+   "v": "c_XX_f469119b_pan.mp4",
+   "tex": "c_XX_f469119b_tex.BIN",
+   "pol": "c_XX_f469119b_pol.BIN",
    "kind": "original"
   },
   {
@@ -1805,6 +1889,230 @@
    "kind": "port",
    "pol": "c_XX_c71397d0_pol.BIN",
    "game": "Darkstalkers"
+  },
+  {
+   "sub": "061195f8",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Cavern",
+   "name": "Cavern",
+   "thumb": "c_XX_061195f8_thumb.jpg",
+   "c": "c_XX_061195f8_c.jpg",
+   "l": "c_XX_061195f8_l.jpg",
+   "r": "c_XX_061195f8_r.jpg",
+   "v": "c_XX_061195f8_pan.mp4",
+   "tex": "c_XX_061195f8_tex.BIN",
+   "pol": "c_XX_061195f8_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "369f482c",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Cell Games Arena",
+   "name": "Cell Games Arena",
+   "thumb": "c_XX_369f482c_thumb.jpg",
+   "c": "c_XX_369f482c_c.jpg",
+   "l": "c_XX_369f482c_l.jpg",
+   "r": "c_XX_369f482c_r.jpg",
+   "v": "c_XX_369f482c_pan.mp4",
+   "tex": "c_XX_369f482c_tex.BIN",
+   "pol": "c_XX_369f482c_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "26e40554",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Galactic Arena",
+   "name": "Galactic Arena",
+   "thumb": "c_XX_26e40554_thumb.jpg",
+   "c": "c_XX_26e40554_c.jpg",
+   "l": "c_XX_26e40554_l.jpg",
+   "r": "c_XX_26e40554_r.jpg",
+   "v": "c_XX_26e40554_pan.mp4",
+   "tex": "c_XX_26e40554_tex.BIN",
+   "pol": "c_XX_26e40554_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "265e47a4",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Islands",
+   "name": "Islands",
+   "thumb": "c_XX_265e47a4_thumb.jpg",
+   "c": "c_XX_265e47a4_c.jpg",
+   "l": "c_XX_265e47a4_l.jpg",
+   "r": "c_XX_265e47a4_r.jpg",
+   "v": "c_XX_265e47a4_pan.mp4",
+   "tex": "c_XX_265e47a4_tex.BIN",
+   "pol": "c_XX_265e47a4_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "6cec6a8e",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Land of the Kais",
+   "name": "Land of the Kais",
+   "thumb": "c_XX_6cec6a8e_thumb.jpg",
+   "c": "c_XX_6cec6a8e_c.jpg",
+   "l": "c_XX_6cec6a8e_l.jpg",
+   "r": "c_XX_6cec6a8e_r.jpg",
+   "v": "c_XX_6cec6a8e_pan.mp4",
+   "tex": "c_XX_6cec6a8e_tex.BIN",
+   "pol": "c_XX_6cec6a8e_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "8d7d44dd",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Planet Namek",
+   "name": "Planet Namek",
+   "thumb": "c_XX_8d7d44dd_thumb.jpg",
+   "c": "c_XX_8d7d44dd_c.jpg",
+   "l": "c_XX_8d7d44dd_l.jpg",
+   "r": "c_XX_8d7d44dd_r.jpg",
+   "v": "c_XX_8d7d44dd_pan.mp4",
+   "tex": "c_XX_8d7d44dd_tex.BIN",
+   "pol": "c_XX_8d7d44dd_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "78baa4b6",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Planet Namek (Destroyed)",
+   "name": "Planet Namek (Destroyed)",
+   "thumb": "c_XX_78baa4b6_thumb.jpg",
+   "c": "c_XX_78baa4b6_c.jpg",
+   "l": "c_XX_78baa4b6_l.jpg",
+   "r": "c_XX_78baa4b6_r.jpg",
+   "v": "c_XX_78baa4b6_pan.mp4",
+   "tex": "c_XX_78baa4b6_tex.BIN",
+   "pol": "c_XX_78baa4b6_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "b1d2c5e3",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Rocky Field",
+   "name": "Rocky Field",
+   "thumb": "c_XX_b1d2c5e3_thumb.jpg",
+   "c": "c_XX_b1d2c5e3_c.jpg",
+   "l": "c_XX_b1d2c5e3_l.jpg",
+   "r": "c_XX_b1d2c5e3_r.jpg",
+   "v": "c_XX_b1d2c5e3_pan.mp4",
+   "tex": "c_XX_b1d2c5e3_tex.BIN",
+   "pol": "c_XX_b1d2c5e3_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "c4075d7b",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Rocky Field (Evening)",
+   "name": "Rocky Field (Evening)",
+   "thumb": "c_XX_c4075d7b_thumb.jpg",
+   "c": "c_XX_c4075d7b_c.jpg",
+   "l": "c_XX_c4075d7b_l.jpg",
+   "r": "c_XX_c4075d7b_r.jpg",
+   "v": "c_XX_c4075d7b_pan.mp4",
+   "tex": "c_XX_c4075d7b_tex.BIN",
+   "pol": "c_XX_c4075d7b_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "ef1e3930",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Space",
+   "name": "Space",
+   "thumb": "c_XX_ef1e3930_thumb.jpg",
+   "c": "c_XX_ef1e3930_c.jpg",
+   "l": "c_XX_ef1e3930_l.jpg",
+   "r": "c_XX_ef1e3930_r.jpg",
+   "v": "c_XX_ef1e3930_pan.mp4",
+   "tex": "c_XX_ef1e3930_tex.BIN",
+   "pol": "c_XX_ef1e3930_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "aef06a72",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - Wasteland",
+   "name": "Wasteland",
+   "thumb": "c_XX_aef06a72_thumb.jpg",
+   "c": "c_XX_aef06a72_c.jpg",
+   "l": "c_XX_aef06a72_l.jpg",
+   "r": "c_XX_aef06a72_r.jpg",
+   "v": "c_XX_aef06a72_pan.mp4",
+   "tex": "c_XX_aef06a72_tex.BIN",
+   "pol": "c_XX_aef06a72_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "7bce13a3",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - West City",
+   "name": "West City",
+   "thumb": "c_XX_7bce13a3_thumb.jpg",
+   "c": "c_XX_7bce13a3_c.jpg",
+   "l": "c_XX_7bce13a3_l.jpg",
+   "r": "c_XX_7bce13a3_r.jpg",
+   "v": "c_XX_7bce13a3_pan.mp4",
+   "tex": "c_XX_7bce13a3_tex.BIN",
+   "pol": "c_XX_7bce13a3_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "17c49b1e",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - West City (Destroyed)",
+   "name": "West City (Destroyed)",
+   "thumb": "c_XX_17c49b1e_thumb.jpg",
+   "c": "c_XX_17c49b1e_c.jpg",
+   "l": "c_XX_17c49b1e_l.jpg",
+   "r": "c_XX_17c49b1e_r.jpg",
+   "v": "c_XX_17c49b1e_pan.mp4",
+   "tex": "c_XX_17c49b1e_tex.BIN",
+   "pol": "c_XX_17c49b1e_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
+  },
+  {
+   "sub": "4720b5f0",
+   "stageId": "XX",
+   "author": "karttoon",
+   "title": "DBFZ - World Tournament",
+   "name": "World Tournament",
+   "thumb": "c_XX_4720b5f0_thumb.jpg",
+   "c": "c_XX_4720b5f0_c.jpg",
+   "l": "c_XX_4720b5f0_l.jpg",
+   "r": "c_XX_4720b5f0_r.jpg",
+   "v": "c_XX_4720b5f0_pan.mp4",
+   "tex": "c_XX_4720b5f0_tex.BIN",
+   "pol": "c_XX_4720b5f0_pol.BIN",
+   "kind": "port",
+   "game": "Dragon Ball FighterZ"
   },
   {
    "sub": "db1db741",
@@ -2802,8 +3110,8 @@
    "sub": "c5698229",
    "stageId": "XX",
    "author": "TVIndustries",
-   "title": "SF3S - Ryu Suzaku Castle",
-   "name": "Ryu Suzaku Castle",
+   "title": "SF3S - Suzaku Castle",
+   "name": "Suzaku Castle",
    "thumb": "c_XX_c5698229_thumb.jpg",
    "c": "c_XX_c5698229_c.jpg",
    "l": "c_XX_c5698229_l.jpg",
@@ -3340,22 +3648,6 @@
    "tex": "c_XX_1931cbc1_tex.BIN",
    "pol": "c_XX_1931cbc1_pol.BIN",
    "kind": "port",
-   "game": "X-Men: Children of the Atom"
-  },
-  {
-   "sub": "a6920569",
-   "stageId": "XX",
-   "author": "TVIndustries",
-   "title": "CotA - Frosty Beach",
-   "name": "Frosty Beach",
-   "thumb": "c_XX_a6920569_thumb.jpg",
-   "c": "c_XX_a6920569_c.jpg",
-   "l": "c_XX_a6920569_l.jpg",
-   "r": "c_XX_a6920569_r.jpg",
-   "v": "c_XX_a6920569_pan.mp4",
-   "tex": "c_XX_a6920569_tex.BIN",
-   "kind": "port",
-   "pol": "c_XX_a6920569_pol.BIN",
    "game": "X-Men: Children of the Atom"
   }
  ]
