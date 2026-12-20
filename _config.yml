@@ -1,0 +1,6 @@
+# GitHub Pages settings. Published sites are limited to 1 GB, so the stage
+# TEX/POL files stay in the repo but are left out of the Pages site.
+# stage-gallery.html links to them through raw.githubusercontent.com, and the
+# randomizer reads them from the repo zip.
+exclude:
+  - stage-textures
