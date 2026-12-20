@@ -1,6 +1,30 @@
 {
  "version": 3,
  "note": "MvC2 stage gallery. stages[] media are bare filenames served from the stages/ CDN folder; tex from stage-textures/. community[] holds user-submitted stage edits, keyed by sub = md5(texture .BIN)[:8], with files named c_{stageId}_{sub}_*.",
+ "gameTags": {
+  "Marvel Super Heroes vs. Street Fighter": "MSHvSF",
+  "Marvel vs. Capcom": "MvC1",
+  "X-Men vs. Street Fighter": "XvSF",
+  "Capcom vs. SNK 2": "CvS2",
+  "Street Fighter Alpha 2": "SFA2",
+  "Street Fighter Alpha 3": "SFA3",
+  "Darkstalkers": "DS",
+  "Mega Man": "MM",
+  "Red Earth": "RedE",
+  "Dragon Ball Z": "DBZ",
+  "Dragon Ball FighterZ": "DBFZ",
+  "Guilty Gear X": "GGX",
+  "Kabuki Klash": "KK",
+  "Marvel Super Heroes": "MSH",
+  "Mortal Kombat II": "MKII",
+  "Resident Evil": "RE",
+  "Street Fighter II": "SFII",
+  "Street Fighter III: 3rd Strike": "SF3S",
+  "Street Fighter III: New Generation": "SF3NG",
+  "X-Men: Children of the Atom": "CotA",
+  "Ultimate Marvel vs. Capcom 3": "UMvC3",
+  "Tatsunoko vs. Capcom: Ultimate All-Stars": "TvCUAS"
+ },
  "stages": [
   {
    "id": "00",
